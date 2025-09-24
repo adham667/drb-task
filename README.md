@@ -30,7 +30,7 @@ A responsive React + TypeScript + Vite application for managing driver assignmen
 
 - **Drivers** have a list of unavailable dates (`unavailableDates`).
 - **Routes** have a name, date, and assigned driver (or are unassigned).
-- A driver cannot be assigned to at most one route per day and cannot be assigned if unavailable.
+- A driver cannot be assigned to more than one route per day and cannot be assigned if unavailable.
 - The default date for filtering drivers is the current date.
 - Past dates are restricted when adding new routes.
 - All UI components are designed to be responsive for mobile and medium screens.
