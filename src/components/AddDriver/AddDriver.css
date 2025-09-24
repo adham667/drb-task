@@ -1,0 +1,64 @@
+@media (max-width: 600px) {
+  .add-driver-form-container {
+    padding: 12px 2vw;
+    max-width: 99vw;
+  }
+  .add-driver-form label {
+    font-size: 0.97rem;
+    gap: 3px;
+  }
+  .add-driver-form input, .add-driver-form select {
+    font-size: 0.95rem;
+    padding: 6px 6px;
+  }
+  .add-driver-form button {
+    font-size: 0.95rem;
+    padding: 8px 0;
+  }
+}
+.add-driver-form-container {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px 0 rgba(0,0,0,0.06);
+  padding: 32px 24px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+.add-driver-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.add-driver-form label {
+  font-weight: 500;
+  color: #22304a;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.add-driver-form input, .add-driver-form select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1.5px solid #b0c4de;
+  font-size: 1rem;
+}
+.add-driver-form button {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 0;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.add-driver-form button:hover {
+  background: #1251a3;
+}
+.add-driver-success {
+  color: #2e7d32;
+  font-weight: 600;
+  margin-top: 8px;
+}
